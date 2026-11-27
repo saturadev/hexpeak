@@ -1,0 +1,49 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild*/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/ProfilerCaptures/
+/MemoryCaptures/
+*.csproj
+*.sln
+*.slnx
+.vs/
+.idea/
+*.pidb
+*.userprefs
+
+# Editor tooling that is not part of the game
+/.sspace/
+/.mcp.json
+/.claude/
+/.cursor/
+CLAUDE.md
+AGENTS.md
+/Packages/com.saturaspace.*/
+/Assets/csc.rsp
+/Assets/csc.rsp.meta
+/ProjectSettings/SaturaRemote/
+
+# Kept locally, not part of Hexpeak
+/Assets/Hexfjord/
+/Assets/Hexfjord.meta
+/Assets/Resources/Hexfjord/
+/Assets/Resources/Hexfjord.meta
+/Assets/Scenes/Hexfjord.unity
+/Assets/Scenes/Hexfjord.unity.meta
+/Assets/Scenes/SampleScene.unity
+/Assets/Scenes/SampleScene.unity.meta
+/Assets/TutorialInfo/
+/Assets/TutorialInfo.meta
+/Assets/Readme.asset
+/Assets/Readme.asset.meta
+
+# Data pipeline: the scripts are in the repo, the raw downloads are not
+/Data/*
+!/Data/alps/
+/Data/alps/raw/
+/Data/alps/preview.png
+/Data/alps/process_stats.json
