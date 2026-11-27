@@ -58,9 +58,9 @@ More games: [saturaspace.com/games](https://saturaspace.com/games)
 ## Model and cost
 
 - Model: **Claude Fable 5.2** in Claude Code.
-- Active time: **113 minutes**.
-- Estimated cost: **$40.96** at Anthropic API list prices.
-- Tokens: 224 input, 372,403 output, 37,016,736 cache read, 1,166,421 cache write.
+- Active time: **128 minutes**.
+- Estimated cost: **$44.88** at Anthropic API list prices.
+- Tokens: 264 input, 393,063 output, 48,462,611 cache read, 1,216,281 cache write.
 
 These numbers cover the whole project, including an earlier prototype on a different map that is not in this repo. The cost is an estimate at API prices.
 
