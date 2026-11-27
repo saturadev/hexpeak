@@ -851,14 +851,14 @@ PlayerSettings:
   editorAssembliesCompatibilityLevel: 1
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: real-data-map
+  metroPackageName: Hexpeak
   metroPackageVersion: 
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
   metroCertificateIssuer: 
   metroCertificateNotAfter: 0000000000000000
-  metroApplicationDescription: real-data-map
+  metroApplicationDescription: Hexpeak
   wsaImages: {}
   metroTileShortName: 
   metroTileShowName: 0
